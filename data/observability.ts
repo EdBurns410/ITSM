@@ -1,0 +1,372 @@
+import { DiagnosticConfig } from '../types';
+
+export const OBSERVABILITY_DIAGNOSTIC: DiagnosticConfig = {
+  id: 'observability',
+  name: 'Observability Diagnostic',
+  description: 'Assess your maturity across Core, Specialised, and Differentiated observability capabilities.',
+  questions: [
+    {
+        id: "q1",
+        maturityLayer: "Core",
+        topic: "Autodiscovery & Service Mapping",
+        businessOutcome: "Strategy Readiness",
+        text: "Can you automatically discover all systems and map their dependencies in real time?",
+        what: "Autodiscovery identifies all components in your environment and maps how they interact.",
+        why: "It eliminates blind spots and shows what else breaks when one service fails.",
+        who: "Ops Teams, SREs, Architects",
+        signalType: "Events"
+    },
+    {
+        id: "q2",
+        maturityLayer: "Core",
+        topic: "Bytecode Injection",
+        businessOutcome: "Operating Model Readiness",
+        text: "Can you inject monitoring code into live applications without touching the source code?",
+        what: "Bytecode injection enables deep visibility without modifying application code.",
+        why: "It provides instant insights with minimal developer effort.",
+        who: "Developers, DevOps, Platform Teams",
+        signalType: "Traces"
+    },
+    {
+        id: "q3",
+        maturityLayer: "Core",
+        topic: "Cloud Platform Monitoring",
+        businessOutcome: "Infrastructure Visibility",
+        text: "Can you monitor native cloud services like RDS, Lambda, and SQS?",
+        what: "Cloud platform monitoring provides visibility into managed services across AWS, Azure, and GCP.",
+        why: "It closes blind spots in cloud-native environments.",
+        who: "Cloud Ops, SREs, Platform Teams",
+        signalType: "Metrics"
+    },
+    {
+        id: "q4",
+        maturityLayer: "Core",
+        topic: "Container Monitoring",
+        businessOutcome: "Change Intelligence",
+        text: "Can you monitor containers and Kubernetes clusters in real time?",
+        what: "Container monitoring tracks ephemeral workloads and orchestrated environments.",
+        why: "It ensures visibility into dynamic infrastructure.",
+        who: "DevOps, SREs, Developers",
+        signalType: "Metrics"
+    },
+    {
+        id: "q5",
+        maturityLayer: "Core",
+        topic: "Customisable Dashboards",
+        businessOutcome: "Value & Utilisation",
+        text: "Can you build dashboards from any data source tailored to each team?",
+        what: "Customisable dashboards allow teams to visualise relevant metrics and KPIs.",
+        why: "It empowers stakeholders with actionable insights.",
+        who: "All teams",
+        signalType: "Metrics"
+    },
+    {
+        id: "q6",
+        maturityLayer: "Core",
+        topic: "Enterprise Scalability",
+        businessOutcome: "Cost Efficiency",
+        text: "Can you scale observability to thousands of servers and millions of data points?",
+        what: "Enterprise scalability ensures performance and reliability at large scale.",
+        why: "It supports growth without degradation.",
+        who: "Architects, Platform Owners, Procurement",
+        signalType: "Metrics"
+    },
+    {
+        id: "q7",
+        maturityLayer: "Core",
+        topic: "Incident Integration",
+        businessOutcome: "Incident Response Effectiveness",
+        text: "Can you automatically create, update, and close tickets in your incident system?",
+        what: "Incident integration connects observability with ITSM workflows.",
+        why: "It accelerates resolution and reduces manual effort.",
+        who: "Service Desk, Ops, SREs",
+        signalType: "Events"
+    },
+    {
+        id: "q8",
+        maturityLayer: "Core",
+        topic: "Infrastructure Monitoring",
+        businessOutcome: "Infrastructure Visibility",
+        text: "Can you monitor CPU, memory, disk, and network across all servers?",
+        what: "Infrastructure monitoring tracks resource usage and health.",
+        why: "It provides foundational visibility into system performance.",
+        who: "Infra Teams, Ops, SREs",
+        signalType: "Metrics"
+    },
+    {
+        id: "q9",
+        maturityLayer: "Core",
+        topic: "Log Monitoring",
+        businessOutcome: "Data Quality",
+        text: "Can you centralise and analyse logs from all systems in one place?",
+        what: "Log monitoring aggregates and parses logs for troubleshooting and auditing.",
+        why: "It explains the root cause behind system behaviour.",
+        who: "Developers, Ops, SREs, Security",
+        signalType: "Logs"
+    },
+    {
+        id: "q10",
+        maturityLayer: "Core",
+        topic: "Real User Monitoring (RUM)",
+        businessOutcome: "Digital Experience (DX)",
+        text: "Can you measure performance from the actual user's browser or mobile app?",
+        what: "RUM captures real-time user interactions and performance metrics.",
+        why: "It reflects true user experience and satisfaction.",
+        who: "Product Owners, Developers, Business Leaders",
+        signalType: "Traces"
+    },
+    {
+        id: "q11",
+        maturityLayer: "Core",
+        topic: "REST API Support",
+        businessOutcome: "Integration & Extensibility",
+        text: "Can you push and pull observability data via APIs for automation?",
+        what: "REST API support enables integration with external systems and workflows.",
+        why: "It enhances automation and interoperability.",
+        who: "Developers, Automation Engineers, Platform Teams",
+        signalType: "Events"
+    },
+    {
+        id: "q12",
+        maturityLayer: "Core",
+        topic: "Synthetic Transaction Monitoring",
+        businessOutcome: "Digital Experience (DX)",
+        text: "Can you simulate user journeys like login and checkout from multiple locations?",
+        what: "Synthetic monitoring tests application performance using scripted transactions.",
+        why: "It detects issues before users are impacted.",
+        who: "Ops, SREs, Product Owners",
+        signalType: "Traces"
+    },
+    {
+        id: "q13",
+        maturityLayer: "Specialised",
+        topic: "Anomaly Detection",
+        businessOutcome: "Incident Response Effectiveness",
+        text: "Can you detect unusual behaviour without static thresholds—using AI to learn what 'normal' looks like?",
+        what: "Anomaly detection uses machine learning to identify deviations from expected patterns without relying on fixed thresholds.",
+        why: "It finds problems you didn’t know to look for, reduces alert noise, and catches subtle issues before escalation.",
+        who: "SREs, Ops Teams",
+        signalType: "Events"
+    },
+    {
+        id: "q14",
+        maturityLayer: "Specialised",
+        topic: "Automated Remediation",
+        businessOutcome: "Operating Model Readiness",
+        text: "Can you automatically trigger fixes when a known issue is detected (e.g., clean temp files when disk is full)?",
+        what: "Automated remediation executes predefined actions in response to detected issues without human intervention.",
+        why: "It eliminates manual toil and resolves common issues instantly, improving operational efficiency.",
+        who: "Ops Teams, SREs",
+        signalType: "Events"
+    },
+    {
+        id: "q15",
+        maturityLayer: "Specialised",
+        topic: "Continuous Profiling",
+        businessOutcome: "Cost Efficiency",
+        text: "Can you continuously analyse code-level CPU and memory usage to find inefficient code?",
+        what: "Continuous profiling collects performance data over time to identify inefficient code paths and resource usage.",
+        why: "It helps developers optimise performance and reduce cloud costs by fixing inefficient code.",
+        who: "Developers, Performance Engineers",
+        signalType: "Metrics"
+    },
+    {
+        id: "q16",
+        maturityLayer: "Specialised",
+        topic: "Distributed Tracing",
+        businessOutcome: "Digital Experience (DX)",
+        text: "Can you trace a single user request across all microservices to pinpoint bottlenecks?",
+        what: "Distributed tracing follows a request across services to identify latency and performance issues.",
+        why: "It enables precise troubleshooting of modern apps and quantifies the impact of slowdowns.",
+        who: "Developers, SREs, Microservice Teams",
+        signalType: "Traces"
+    },
+    {
+        id: "q17",
+        maturityLayer: "Specialised",
+        topic: "Network Performance Monitoring (NPM)",
+        businessOutcome: "Infrastructure Visibility",
+        text: "Can you monitor traffic, latency, and packet loss to isolate network issues?",
+        what: "NPM tracks network metrics to identify performance bottlenecks and connectivity problems.",
+        why: "It resolves the 'app vs network' blame game and accelerates issue resolution.",
+        who: "Network Ops, SREs",
+        signalType: "Metrics"
+    },
+    {
+        id: "q18",
+        maturityLayer: "Specialised",
+        topic: "OpenTelemetry Support",
+        businessOutcome: "Integration & Extensibility",
+        text: "Can you ingest data via OpenTelemetry to avoid vendor lock-in?",
+        what: "OpenTelemetry is an open standard for collecting telemetry data across platforms and tools.",
+        why: "It ensures flexibility and future-proofing by enabling vendor-neutral instrumentation.",
+        who: "Architects, Developers, Platform Teams",
+        signalType: "Traces"
+    },
+    {
+        id: "q19",
+        maturityLayer: "Specialised",
+        topic: "Serverless Monitoring",
+        businessOutcome: "Change Intelligence",
+        text: "Can you monitor short-lived serverless functions like AWS Lambda?",
+        what: "Serverless monitoring tracks execution, performance, and errors in ephemeral compute functions.",
+        why: "It provides visibility into functions that traditional agents cannot monitor.",
+        who: "Developers, Cloud Ops",
+        signalType: "Metrics"
+    },
+    {
+        id: "q20",
+        maturityLayer: "Specialised",
+        topic: "Service-Level Objectives (SLOs)",
+        businessOutcome: "Strategy Readiness",
+        text: "Can you define and track reliability targets (e.g., '99.9% of homepage loads under 1s')?",
+        what: "SLOs are measurable performance targets that align technical reliability with business expectations.",
+        why: "They drive accountability and align IT performance with business goals.",
+        who: "SREs, Product Owners, Business Leaders",
+        signalType: "Metrics"
+    },
+    {
+        id: "q21",
+        maturityLayer: "Specialised",
+        topic: "Session Replay",
+        businessOutcome: "Digital Experience (DX)",
+        text: "Can you record and replay a user’s session to diagnose front-end issues?",
+        what: "Session replay captures user interactions to visually reproduce issues and behaviours.",
+        why: "It provides definitive evidence for debugging and improves user experience.",
+        who: "Support Desk, Developers, UX/UI Designers",
+        signalType: "Traces"
+    },
+    {
+        id: "q22",
+        maturityLayer: "Differentiated",
+        topic: "Application Security Management",
+        businessOutcome: "Risk & Compliance",
+        text: "Can you detect and block security vulnerabilities inside the application as it runs?",
+        what: "Integrates security monitoring inside the application to identify and block vulnerabilities in real-time.",
+        why: "Goes beyond firewalls to find threats in the code itself before they hit production.",
+        who: "AppSec Teams, DevOps, Developers",
+        signalType: "Events"
+    },
+    {
+        id: "q23",
+        maturityLayer: "Differentiated",
+        topic: "Automated Root Cause Analysis (RCA)",
+        businessOutcome: "Incident Response Effectiveness",
+        text: "Can you use AI to cut through alert noise and pinpoint the real root cause of an incident?",
+        what: "Uses AI to analyse alerts and identify the actual root cause.",
+        why: "Slashes resolution time by stopping engineers from chasing symptoms.",
+        who: "Ops, SREs, Engineering Leads",
+        signalType: "Traces"
+    },
+    {
+        id: "q24",
+        maturityLayer: "Differentiated",
+        topic: "Business Insights",
+        businessOutcome: "Business Alignment Readiness",
+        text: "Can you link IT performance to business metrics like revenue or conversion?",
+        what: "Connects IT performance data to business metrics.",
+        why: "Translates tech data into business impact and proves IT’s value.",
+        who: "Product Owners, Business Leaders, Execs",
+        signalType: "Metrics"
+    },
+    {
+        id: "q25",
+        maturityLayer: "Differentiated",
+        topic: "CI/CD Integration",
+        businessOutcome: "Change Intelligence",
+        text: "Can you plug into your build pipeline to catch performance issues before code hits production?",
+        what: "Integrates with CI/CD pipelines to detect performance issues early.",
+        why: "Prevents bad code from reaching users by shifting observability left.",
+        who: "Developers, DevOps, Platform Teams",
+        signalType: "Events"
+    },
+    {
+        id: "q26",
+        maturityLayer: "Differentiated",
+        topic: "Collaboration Tool Support",
+        businessOutcome: "Operating Model Readiness",
+        text: "Can you send alerts and dashboards directly into Slack, Teams, or other chat platforms?",
+        what: "Integrates observability tools with collaboration platforms.",
+        why: "Brings observability into daily workflows for faster action.",
+        who: "All technical teams",
+        signalType: "Events"
+    },
+    {
+        id: "q27",
+        maturityLayer: "Differentiated",
+        topic: "Cost Optimisation",
+        businessOutcome: "Cost Efficiency",
+        text: "Can you analyse cloud usage and recommend ways to cut waste and reduce spend?",
+        what: "Analyses cloud usage and provides cost-saving recommendations.",
+        why: "Turns observability into a cost-saving engine.",
+        who: "FinOps, Cloud Ops, Platform Owners",
+        signalType: "Metrics"
+    },
+    {
+        id: "q28",
+        maturityLayer: "Differentiated",
+        topic: "Event Intelligence",
+        businessOutcome: "Incident Response Effectiveness",
+        text: "Can you use AI to reduce thousands of alerts into a few actionable incidents?",
+        what: "Uses AI to correlate alerts and reduce noise.",
+        why: "Ends alert fatigue and ensures focus on critical issues.",
+        who: "Ops, SREs, Service Desk",
+        signalType: "Events"
+    },
+    {
+        id: "q29",
+        maturityLayer: "Differentiated",
+        topic: "GenAI Assistance",
+        businessOutcome: "Value & Utilisation",
+        text: "Can you embed generative AI to answer observability questions in plain English?",
+        what: "Uses GenAI to provide natural language responses to observability queries.",
+        why: "Makes complex data accessible to all users.",
+        who: "All users",
+        signalType: "Logs"
+    },
+    {
+        id: "q30",
+        maturityLayer: "Differentiated",
+        topic: "LLM Observability",
+        businessOutcome: "Risk & Compliance",
+        text: "Can you monitor the behaviour and performance of Large Language Models (LLMs)?",
+        what: "Monitors LLMs to understand performance and behaviour.",
+        why: "Essential for safe and cost-effective AI operations.",
+        who: "AI/ML Engineers, Developers, Data Scientists",
+        signalType: "Metrics"
+    },
+    {
+        id: "q31",
+        maturityLayer: "Differentiated",
+        topic: "Sustainability Monitoring",
+        businessOutcome: "Business Alignment Readiness",
+        text: "Can you track the energy use and carbon footprint of your IT infrastructure?",
+        what: "Tracks energy consumption and carbon footprint of IT systems.",
+        why: "Supports ESG reporting and promotes greener IT practices.",
+        who: "ESG Teams, Platform Owners, Executives",
+        signalType: "Metrics"
+    },
+    {
+        id: "q32",
+        maturityLayer: "Differentiated",
+        topic: "Security Information and Event Management (SIEM)",
+        businessOutcome: "Risk & Compliance",
+        text: "Can you collect and analyse security data across the enterprise to detect threats?",
+        what: "Aggregates and analyses security data for threat detection.",
+        why: "Enables mature threat detection and response.",
+        who: "SOC Teams, Security Analysts",
+        signalType: "Logs"
+    },
+    {
+        id: "q33",
+        maturityLayer: "Differentiated",
+        topic: "Telemetry Pipelines",
+        businessOutcome: "Data Quality",
+        text: "Can you route, filter, and transform telemetry data before it’s stored?",
+        what: "Controls telemetry data flow for routing, filtering, and transformation.",
+        why: "Reduces cost and ensures compliance by managing data quality.",
+        who: "Architects, Platform Owners, Compliance Teams",
+        signalType: "Logs"
+    }
+  ]
+};
