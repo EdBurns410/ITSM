@@ -39,8 +39,10 @@ export interface ScoreResult {
 export interface GroupScore {
   name: string;
   score: number;
+  completeness: number;
   rag: RagStatus;
   totalQuestions: number;
+  answeredQuestions: number;
 }
 
 export interface HeatmapCell {

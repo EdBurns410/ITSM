@@ -29,11 +29,69 @@
     </script>
     <style>
       body { font-family: 'Inter', sans-serif; background-color: #F8FAFC; }
+      
       @media print {
-        .no-print { display: none !important; }
-        body { background-color: white; }
-        .shadow-sm, .shadow-md, .shadow-lg, .shadow-xl { box-shadow: none !important; }
-        .border { border-color: #cbd5e1 !important; }
+        @page { 
+          margin: 0.5cm; 
+          size: A4;
+        }
+        
+        body { 
+          background-color: white !important; 
+          -webkit-print-color-adjust: exact !important;
+          print-color-adjust: exact !important;
+          color-adjust: exact !important;
+          font-size: 12px;
+          overflow: visible !important;
+        }
+
+        /* Hide non-printable elements */
+        .no-print, footer { display: none !important; }
+        
+        /* Show header but remove shadow/sticky for print */
+        header {
+            position: static !important;
+            box-shadow: none !important;
+            border-bottom: 2px solid #e2e8f0 !important;
+            margin-bottom: 20px !important;
+            display: block !important;
+            width: 100% !important;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+        
+        /* Ensure full width for containers */
+        .max-w-7xl, .max-w-5xl, .container { 
+            max-width: none !important; 
+            width: 100% !important; 
+            padding: 0 !important; 
+            margin: 0 !important;
+        }
+
+        /* Avoid breaking inside cards */
+        .print-break-inside-avoid { 
+            break-inside: avoid; 
+            page-break-inside: avoid; 
+            margin-bottom: 1cm;
+        }
+
+        /* Remove shadows and add borders for print clarity */
+        .shadow-sm, .shadow-md, .shadow-lg, .shadow-xl { 
+            box-shadow: none !important; 
+            border: 1px solid #e2e8f0 !important; 
+        }
+
+        /* Force backgrounds */
+        * {
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+        
+        /* Recharts fixes for print - ensure they have size */
+        .recharts-wrapper { 
+            width: 100% !important; 
+            position: static !important; /* Helps sometimes with SVG rendering issues */
+        }
       }
     </style>
   <script type="importmap">
@@ -49,6 +107,7 @@
   }
 }
 </script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
 </head>
   <body>
     <div id="root"></div>

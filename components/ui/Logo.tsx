@@ -2,8 +2,8 @@ import React from 'react';
 
 export const Logo = ({ className = "h-12" }: { className?: string }) => (
   <div className={`flex items-center gap-2 ${className}`}>
-    {/* Increased viewBox width from 200 to 330 to accommodate text without overflow/overlap */}
-    <svg viewBox="0 0 330 60" className="h-full w-auto">
+    {/* Increased viewBox width to 380 to accommodate text comfortably */}
+    <svg viewBox="0 0 380 60" className="h-full w-auto">
       {/* Eye Icon Circle - Blue */}
       <circle cx="30" cy="30" r="20" fill="#0277B6" />
       {/* Eye Shape - White Outline */}
@@ -17,7 +17,7 @@ export const Logo = ({ className = "h-12" }: { className?: string }) => (
       <path d="M95 10 L135 30 L95 50 Z" fill="#FF7518" strokeLinejoin="round" />
       
       {/* Text */}
-      <text x="145" y="38" fontFamily="sans-serif" fontSize="28" fontWeight="600" fill="#000">
+      <text x="150" y="39" fontFamily="sans-serif" fontSize="32" fontWeight="700" fill="#000" letterSpacing="-0.5">
         Unified<tspan fontWeight="300">Praxis</tspan>
       </text>
     </svg>

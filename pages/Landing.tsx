@@ -13,7 +13,7 @@ export const Landing = () => {
           Unified Service Management Diagnostics
         </h1>
         <p className="text-xl text-slate-600 max-w-2xl mx-auto">
-          Assess your operational maturity, identify gaps, and build a roadmap for transformation with our standardized assessment framework.
+          Assess your operational maturity, identify gaps, and build a roadmap for transformation with our standardised assessment framework.
         </p>
       </div>
 
@@ -61,7 +61,7 @@ export const Landing = () => {
             </div>
             <h3 className="text-2xl font-bold text-slate-900 mb-3">Automation</h3>
             <p className="text-slate-600 mb-8 leading-relaxed">
-              Analyze your automation footprint to reduce toil, improve consistency, and accelerate delivery velocity.
+              Analyse your automation footprint to reduce toil, improve consistency, and accelerate delivery velocity.
             </p>
             <Button variant="outline" disabled className="w-full cursor-not-allowed">
               Coming Soon

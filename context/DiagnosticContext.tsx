@@ -28,7 +28,9 @@ export const DiagnosticProvider = ({ children }: { children: ReactNode }) => {
     setAnswers(prev => {
       const existing = prev.find(a => a.questionId === questionId);
       if (existing) {
-        return prev.map(a => a.questionId === questionId ? { ...a, rag, comment } : a);
+        // If comment is undefined (not passed), preserve the existing comment
+        const newComment = comment === undefined ? existing.comment : comment;
+        return prev.map(a => a.questionId === questionId ? { ...a, rag, comment: newComment } : a);
       }
       return [...prev, { questionId, rag, comment }];
     });
